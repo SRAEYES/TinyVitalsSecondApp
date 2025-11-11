@@ -14,6 +14,8 @@ class OnboardingViewController: UIViewController {
     }
     
     @IBAction func nextButtonTapped(_ sender: UIButton) {
-        print("Continue button tapped")
+        let loginVC = ForgotPasswordViewController(nibName: "ForgotPasswordViewController", bundle: nil)
+                self.present(loginVC, animated: true, completion: nil)
+
     }
 }

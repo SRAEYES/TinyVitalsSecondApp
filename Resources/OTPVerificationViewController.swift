@@ -27,22 +27,27 @@ class OTPVerificationViewController: UIViewController {
             print("Please enter OTP")
             return
         }
-            if enteredOTP == generatedOTP {
-                        print(" OTP verified successfully!")
-                        // Navigate to Reset Password screen next
-                    } else {
-                        print(" Incorrect OTP")
-                    }
+        if enteredOTP == generatedOTP {
+            print(" OTP verified successfully!")
+            // Navigate to Reset Password screen next
+        } else {
+            print(" Incorrect OTP")
+        }
+        if enteredOTP == generatedOTP {
+            print(" OTP verified successfully!")
+            
+            let resetVC = ResetPasswordViewController(nibName: "ResetPasswordViewController", bundle: nil)
+            self.present(resetVC, animated: true)
+        }
+        
+        /*
+         // MARK: - Navigation
+         
+         // In a storyboard-based application, you will often want to do a little preparation before navigation
+         override func prepare(for segue: UIStoryboardSegue, sender: Any?) {
+         // Get the new view controller using segue.destination.
+         // Pass the selected object to the new view controller.
+         }
+         */
     }
-    
-    /*
-    // MARK: - Navigation
-
-    // In a storyboard-based application, you will often want to do a little preparation before navigation
-    override func prepare(for segue: UIStoryboardSegue, sender: Any?) {
-        // Get the new view controller using segue.destination.
-        // Pass the selected object to the new view controller.
-    }
-    */
-
 }
