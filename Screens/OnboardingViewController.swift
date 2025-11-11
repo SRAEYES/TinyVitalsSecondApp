@@ -14,6 +14,8 @@ class OnboardingViewController: UIViewController {
     }
     
     @IBAction func nextButtonTapped(_ sender: UIButton) {
-        print("Continue button tapped")
+        let profilesVC = ProfilesViewController(nibName: "ProfilesViewController", bundle: nil)
+            profilesVC.modalPresentationStyle = .fullScreen
+            self.present(profilesVC, animated: true)
     }
 }
