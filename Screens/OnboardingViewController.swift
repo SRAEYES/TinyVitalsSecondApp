@@ -14,6 +14,8 @@ class OnboardingViewController: UIViewController {
     }
     
     @IBAction func nextButtonTapped(_ sender: UIButton) {
-        print("Continue button tapped")
+        let signupVC = SignupViewController2(nibName: "SignupViewController2", bundle: nil)
+        self.present(signupVC, animated: true, completion: nil)
+
     }
 }
